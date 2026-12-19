@@ -1,13 +1,27 @@
 # stefanshabbir.dev
 
-One repo for all of my sites. Plain HTML, CSS and JavaScript, with no build step.
+My website. Plain HTML, CSS and JavaScript, with no build step. Everything served is in `main/`.
 
 | Folder | Address |
 |---|---|
-| `main/` | [stefanshabbir.dev](https://stefanshabbir.dev) |
-| `studio/` | studio.stefanshabbir.dev (video and photography) |
-| `code/` | code.stefanshabbir.dev (code and data write-ups) |
+| `main/` | stefanshabbir.dev |
+| `main/studio/` | stefanshabbir.dev/studio (video and photography) |
+| `main/code/` | stefanshabbir.dev/code (code and data write-ups) |
 
-Each folder is deployed separately: in Cloudflare, create one project per folder and set its **root directory** to that folder.
+All pages share `main/css/style.css` and `main/js/main.js`; `studio` and `code` adjust colours in their own `css/theme.css`.
 
-`css/style.css` and `js/main.js` are copied into each folder, so change all three when the shared design changes.
+## Add work
+
+- **Video:** upload to YouTube or Vimeo, then paste the embed line shown in the comment in `main/studio/index.html`.
+- **Photo:** put a web-sized copy (about 1600px wide) in `main/studio/photos/`. Remove location data first: this repo is public.
+- **Write-up:** copy `main/code/projects/_template.html`, add a card in `main/code/index.html` and a line in `main/sitemap.xml`. Remove the template's `noindex` line.
+
+## Preview
+
+```powershell
+python -m http.server 8000 --directory main
+```
+
+## Deploy
+
+Cloudflare deploys on every push to `main`, with root directory `main`.
