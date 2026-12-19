@@ -10,6 +10,7 @@ Plain HTML, CSS and JavaScript. There is no build step.
 - `css/style.css`: design (colours and fonts are variables at the top)
 - `js/main.js`: scroll reveal and footer clock
 - `_headers`: security and cache headers for Cloudflare Pages
+- `robots.txt`, `sitemap.xml`, `og-image.png`: search and social sharing. Add new pages to the sitemap.
 
 ## Preview locally
 
