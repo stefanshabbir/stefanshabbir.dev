@@ -3,12 +3,214 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>stefanshabbir.dev</title>
+  <title>Stefan Shabbir | Full-stack web developer</title>
+  <meta name="description" content="Stefan Shabbir builds full-stack web apps: dashboards, healthcare tools and ERP systems with Next.js, React, Supabase and Python.">
+  <meta name="theme-color" content="#fbfaf4">
+  <meta property="og:title" content="Stefan Shabbir | Full-stack web developer">
+  <meta property="og:description" content="Full-stack web apps built in public. See the projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://stefanshabbir.dev/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-  <main>
-    <h1>stefanshabbir.dev</h1>
-    <p>Coming soon.</p>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="stefanshabbir.dev, back to top">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">stefanshabbir<span class="brand-dev">.dev</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-small" href="#contact"><span>Get in touch</span><i class="dot" aria-hidden="true"></i></a>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <h1 class="hero-title">
+        <span class="line">
+          <span>I build</span>
+          <span class="pills" aria-hidden="true">
+            <span class="pill">FULL-STACK</span>
+            <span class="pill">WEB APPS</span>
+            <span class="pill">UI</span>
+          </span>
+        </span>
+        <span class="line">
+          <span>websites</span>
+          <svg class="inline-media" viewBox="0 0 190 106" role="img" aria-label="Stylised code editor window">
+            <rect width="190" height="106" rx="10" fill="#14141a"/>
+            <circle cx="14" cy="13" r="3.5" fill="#ff5f57"/><circle cx="27" cy="13" r="3.5" fill="#febc2e"/><circle cx="40" cy="13" r="3.5" fill="#28c840"/>
+            <rect x="16" y="30" width="46" height="6" rx="3" fill="#ff4d1c"/>
+            <rect x="68" y="30" width="70" height="6" rx="3" fill="#6b7280"/>
+            <rect x="28" y="44" width="92" height="6" rx="3" fill="#a78bfa"/>
+            <rect x="28" y="58" width="58" height="6" rx="3" fill="#6b7280"/>
+            <rect x="92" y="58" width="48" height="6" rx="3" fill="#34d399"/>
+            <rect x="28" y="72" width="80" height="6" rx="3" fill="#6b7280"/>
+            <rect x="16" y="86" width="30" height="6" rx="3" fill="#ff4d1c"/>
+          </svg>
+          <span>people</span>
+        </span>
+        <span class="line"><span>love to use</span></span>
+      </h1>
+      <p class="hero-sub">
+        Full-stack developer making fast, tidy web apps for real users.<br>
+        <a class="accent" href="https://github.com/stefanshabbir" rel="noopener">Building in public on GitHub</a>
+      </p>
+    </section>
+
+    <!-- STACK MARQUEE -->
+    <section class="marquee" id="stack" aria-label="Technologies I use">
+      <div class="marquee-label">BUILT<br>WITH</div>
+      <div class="marquee-viewport">
+        <ul class="marquee-track">
+          <li>TypeScript</li><li>Next.js</li><li>React</li><li>Supabase</li><li>Node.js</li><li>Python</li><li>FastAPI</li><li>MongoDB</li><li>C#</li><li>HTML &amp; CSS</li>
+        </ul>
+        <ul class="marquee-track" aria-hidden="true">
+          <li>TypeScript</li><li>Next.js</li><li>React</li><li>Supabase</li><li>Node.js</li><li>Python</li><li>FastAPI</li><li>MongoDB</li><li>C#</li><li>HTML &amp; CSS</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section-head reveal">
+        <p class="eyebrow">SELECTED&nbsp;• WORK</p>
+        <h2>Featured projects <sup class="count">(06)</sup></h2>
+        <p class="lede">Built for people who depend on them: patients, shoppers, finance teams and librarians.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card reveal">
+          <a class="card-link" href="https://medi-follow.vercel.app" rel="noopener" aria-label="MediFollow, live demo"></a>
+          <div class="thumb thumb-1" aria-hidden="true"><span>MF</span></div>
+          <div class="card-body">
+            <h3>MediFollow</h3>
+            <p>Appointment and follow-up platform with separate admin, doctor and patient dashboards, schedules and email reminders.</p>
+            <ul class="tags"><li>Next.js</li><li>Supabase</li><li>Live demo</li></ul>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <a class="card-link" href="https://wd-2-urban-harvest.vercel.app" rel="noopener" aria-label="Urban Harvest Hub, live demo"></a>
+          <div class="thumb thumb-2" aria-hidden="true"><span>UH</span></div>
+          <div class="card-body">
+            <h3>Urban Harvest Hub</h3>
+            <p>Installable web app for eco-conscious communities that mixes a shop with workshops and events.</p>
+            <ul class="tags"><li>React</li><li>Express</li><li>MongoDB</li><li>PWA</li></ul>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <a class="card-link" href="https://github.com/stefanshabbir/POP-ERP" rel="noopener" aria-label="POP-ERP on GitHub"></a>
+          <div class="thumb thumb-3" aria-hidden="true"><span>ERP</span></div>
+          <div class="card-body">
+            <h3>POP-ERP</h3>
+            <p>Small-business ERP split into an accounting service, an inventory service and a dashboard.</p>
+            <ul class="tags"><li>FastAPI</li><li>NestJS</li><li>Next.js</li></ul>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <a class="card-link" href="https://cc-2-tms.vercel.app" rel="noopener" aria-label="CC2 TMS, live demo"></a>
+          <div class="thumb thumb-4" aria-hidden="true"><span>TMS</span></div>
+          <div class="card-body">
+            <h3>CC2 TMS</h3>
+            <p>Web application built with Next.js and TypeScript. <!-- TODO: say what it does in one line --></p>
+            <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Live demo</li></ul>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <a class="card-link" href="https://github.com/stefanshabbir/hospital-website" rel="noopener" aria-label="Hospital website on GitHub"></a>
+          <div class="thumb thumb-5" aria-hidden="true"><span>HW</span></div>
+          <div class="card-body">
+            <h3>Hospital Website</h3>
+            <p>Multi-page hospital site with a pharmacy, doctors and patient portal, written in plain HTML, CSS and JavaScript with no frameworks.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <a class="card-link" href="https://github.com/stefanshabbir/SDAM2_LMS" rel="noopener" aria-label="Library management system on GitHub"></a>
+          <div class="thumb thumb-6" aria-hidden="true"><span>LMS</span></div>
+          <div class="card-body">
+            <h3>Library Management System</h3>
+            <p>Desktop application for borrowing and returning books, designed with UML first and built in C#.</p>
+            <ul class="tags"><li>C#</li><li>UML</li></ul>
+          </div>
+        </article>
+      </div>
+
+      <p class="more reveal"><a class="link-arrow" href="https://github.com/stefanshabbir?tab=repositories" rel="noopener">See every repository on GitHub <span aria-hidden="true">↗</span></a></p>
+    </section>
+
+    <!-- ABOUT / SERVICES -->
+    <section class="section about" id="about">
+      <div class="section-head reveal">
+        <p class="eyebrow">ABOUT&nbsp;• ME</p>
+        <h2>How I work</h2>
+      </div>
+      <div class="two-col">
+        <div class="panel reveal">
+          <h3>Web apps</h3>
+          <p>Authenticated, data-driven products: dashboards, scheduling, inventory, anything that has to be right every time. I model the data first, then build the screens on top of it.</p>
+        </div>
+        <div class="panel reveal">
+          <h3>Interfaces</h3>
+          <p>Clear layouts, quick pages and accessible controls. I would rather ship a simple screen that people finish than a clever one they abandon.</p>
+        </div>
+      </div>
+      <p class="about-text reveal">
+        <!-- TODO: replace with 2 or 3 sentences about you: where you study or work, what you are looking for. -->
+        I am a developer who learns by building complete products, from database schema to deployed page, and puts the code on GitHub as I go.
+      </p>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="contact">
+      <h2 class="cta-title reveal">Let's build<br>something people use</h2>
+      <a class="btn btn-large" href="https://github.com/stefanshabbir" rel="noopener"><span>Say hello on GitHub</span><i class="dot" aria-hidden="true"></i></a>
+      <!-- TODO: add an email link here once you pick a public address, e.g. <a href="mailto:you@stefanshabbir.dev"> -->
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-cols">
+      <div>
+        <p class="footer-h">NAVIGATION</p>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-h">ELSEWHERE</p>
+        <ul>
+          <li><a href="https://github.com/stefanshabbir" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-h">YOUR LOCAL TIME</p>
+        <p><time id="clock" aria-live="off">--:--</time></p>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>Website version 1.0</span>
+      <a href="#top">Back to top ↑</a>
+      <span>© <span id="year">2026</span> Stefan Shabbir</span>
+    </div>
+  </footer>
 </body>
 </html>
