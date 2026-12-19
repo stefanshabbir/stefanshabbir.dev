@@ -11,4 +11,4 @@ Charts: export them from your notebook as PNG or SVG into `images/`. Clear any p
 
 ## Deploy
 
-Cloudflare Pages, preset None, no build command, output directory `/`. Add the custom domain `code.stefanshabbir.dev`.
+Cloudflare project with root directory `code`, no build command. Add the custom domain `code.stefanshabbir.dev`.

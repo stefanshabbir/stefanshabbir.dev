@@ -11,4 +11,4 @@ Videography and photography. Plain HTML and CSS, no build step.
 
 ## Deploy
 
-Cloudflare Pages, preset None, no build command, output directory `/`. Add the custom domain `studio.stefanshabbir.dev`.
+Cloudflare project with root directory `studio`, no build command. Add the custom domain `studio.stefanshabbir.dev`.
