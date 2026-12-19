@@ -1,29 +1,13 @@
 # stefanshabbir.dev
 
-Source for my personal website, [stefanshabbir.dev](https://stefanshabbir.dev).
+One repo for all of my sites. Plain HTML, CSS and JavaScript, with no build step.
 
-Plain HTML, CSS and JavaScript. There is no build step.
+| Folder | Address |
+|---|---|
+| `main/` | [stefanshabbir.dev](https://stefanshabbir.dev) |
+| `studio/` | studio.stefanshabbir.dev (video and photography) |
+| `code/` | code.stefanshabbir.dev (code and data write-ups) |
 
-## Files
+Each folder is deployed separately: in Cloudflare, create one project per folder and set its **root directory** to that folder.
 
-- `index.html`: the whole page
-- `css/style.css`: design (colours and fonts are variables at the top)
-- `js/main.js`: scroll reveal and footer clock
-- `_headers`: security and cache headers for Cloudflare Pages
-- `robots.txt`, `sitemap.xml`, `og-image.png`: search and social sharing. Add new pages to the sitemap.
-
-## Preview locally
-
-```powershell
-python -m http.server 8000
-```
-
-Then open http://localhost:8000.
-
-## Deploy on Cloudflare Pages
-
-Connect this repo in Cloudflare Pages with framework preset **None**, build command empty, output directory `/`.
-
-## To do
-
-Search `index.html` for `TODO`: the CC2 TMS description, the about paragraph and a public contact email.
+`css/style.css` and `js/main.js` are copied into each folder, so change all three when the shared design changes.
