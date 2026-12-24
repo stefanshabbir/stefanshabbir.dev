@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kriyas | Order on WhatsApp</title>
+<meta name="description" content="See the Kriyas menu and order on WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2a0350">
+<link rel="icon" href="logo.png">
+<style>
+:root{--ground:#2a0350;--panel:#3a0b66;--accent:#e0ac5c;--on-accent:#2a0350;--text:#f8eedd;--soft:color-mix(in srgb,var(--text) 74%,var(--ground));--line:color-mix(in srgb,var(--text) 16%,transparent);--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Noto Serif",serif}
+*{box-sizing:border-box}
+html{color-scheme:dark;scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--text);font:1rem/1.5 system-ui,"Segoe UI",Roboto,sans-serif;padding-bottom:7rem}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.demo{margin:0;padding:.5rem 1rem;text-align:center;font-size:.875rem;background:var(--accent);color:var(--on-accent)}
+.hero{position:relative}
+.hero img.photo{display:block;width:100%;height:clamp(190px,34vw,380px);object-fit:cover;object-position:50% 55%}
+.hero.has-photo::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:62%;background:linear-gradient(transparent,var(--ground))}
+.wrap{max-width:64rem;margin:0 auto;padding:0 1.25rem}
+.id{display:flex;align-items:center;gap:1rem;padding-top:2rem}
+.has-photo+.wrap .id{padding-top:.25rem}
+.id img{width:4.5rem;height:4.5rem}
+h1{font:400 clamp(2.5rem,9vw,4rem)/1 var(--serif);margin:0;letter-spacing:-.01em}
+.facts{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem;margin:1.25rem 0 0;padding:0;list-style:none;color:var(--soft)}
+.facts a{display:inline-block;padding:.35rem 0}.facts li{padding:.35rem 0}.facts li:has(a){padding:0}
+.menu{display:grid;gap:3rem;margin-top:2.75rem}
+@media(min-width:52rem){.menu{grid-template-columns:1fr 1fr;gap:4rem}}
+h2{font:400 1.75rem/1.2 var(--serif);margin:0 0 .25rem}
+.note{margin:0 0 .75rem;color:var(--soft)}
+.items{list-style:none;margin:0;padding:0}
+.item{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.5rem;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.item h3{font:400 1.2rem/1.25 var(--serif);margin:0}
+.price{color:var(--soft);font-variant-numeric:tabular-nums}
+.step{display:flex;align-items:center;flex:none}
+.step button{width:2.75rem;height:2.75rem;border-radius:50%;border:1.5px solid var(--accent);background:none;font-size:0;cursor:pointer;color:var(--accent);padding:0;background:linear-gradient(currentColor,currentColor) center/.95rem 2px no-repeat}
+.step .more{background:linear-gradient(currentColor,currentColor) center/.95rem 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px .95rem no-repeat}
+.step .less,.step output{visibility:hidden}
+.item.on .less,.item.on output{visibility:visible}
+.item.on .more{background-color:var(--accent);color:var(--on-accent)}
+.step output{min-width:3.9rem;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:.75rem 1.25rem calc(.75rem + env(safe-area-inset-bottom));background:var(--panel);border-top:1px solid var(--line);z-index:2}
+.bar[hidden]{display:none}
+.bar button,.send{width:100%;max-width:64rem;margin:0 auto;display:flex;justify-content:space-between;gap:1rem;min-height:3.25rem;align-items:center;padding:.5rem 1.25rem;border:0;border-radius:.75rem;background:var(--accent);color:var(--on-accent);font-weight:650;cursor:pointer;text-decoration:none}
+.send{justify-content:center;margin-top:1.25rem}
+dialog{width:min(34rem,100%);max-width:100%;max-height:92dvh;margin:auto auto 0;border:0;border-radius:1.25rem 1.25rem 0 0;padding:1.5rem 1.25rem calc(1.5rem + env(safe-area-inset-bottom));background:var(--panel);color:var(--text);overflow:auto}
+@media(min-width:40rem){dialog{margin:auto;border-radius:1.25rem;padding:2rem}}
+dialog::backdrop{background:#000a}
+.head{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.close{min-height:2.75rem;padding:0 .75rem;background:none;border:0;text-decoration:underline;cursor:pointer}
+.sum{list-style:none;padding:0;margin:.75rem 0 1.25rem;font-variant-numeric:tabular-nums}
+.sum li{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 0}
+.sum .t{border-top:1px solid var(--line);margin-top:.4rem;padding-top:.8rem;font-weight:650}
+label,legend{display:block;font-weight:600;padding:0;margin-bottom:.35rem}
+fieldset{border:0;padding:0;margin:0 0 1rem}
+.pick{display:flex;gap:.6rem}
+.pick label{flex:1;display:flex;align-items:center;gap:.6rem;min-height:3rem;padding:0 .9rem;margin:0;border:1.5px solid var(--line);border-radius:.6rem;font-weight:400;cursor:pointer}
+.pick label:has(:checked){border-color:var(--accent)}
+.pick input{accent-color:var(--accent);width:1.15rem;height:1.15rem;margin:0}
+.f{margin-bottom:1rem}
+.f input,.f textarea{width:100%;min-height:3rem;padding:.65rem .9rem;border:1.5px solid color-mix(in srgb,var(--text) 45%,transparent);border-radius:.6rem;background:var(--ground)}
+.err{color:var(--text);font-weight:600;margin:.4rem 0 0}
+.small{color:var(--soft);font-size:.9375rem;margin:.9rem 0 0}
+footer{margin-top:3.5rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--soft)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<p class="demo">Demo page. Not yet approved by Kriyas.</p>
+<div class="hero has-photo"><img class="photo" src="hero.jpg" alt="Two brass dishes of savoury snacks with curry leaves"></div>
+<div class="wrap">
+<header>
+<div class="id"><img src="logo.png" alt="" width="72" height="72"><h1>Kriyas</h1></div>
+<ul class="facts"><li><a href="https://www.google.com/maps/search/?api=1&amp;query=82B%206th%20Lane%2C%20Kotahena%2C%20Colombo%2013">82B 6th Lane, Kotahena, Colombo 13</a></li><li>10 am to 6 pm</li><li><a href="tel:+94770037113">+94 77 003 7113</a></li></ul>
+</header>
+<main class="menu"><section aria-labelledby="s0"><h2 id="s0">By the piece</h2><ul class="items"><li class="item" data-k="0"><div><h3>Laddu</h3><span class="price">Rs. 100</span></div><div class="step"><button class="less" type="button" aria-label="Less Laddu">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Laddu">+</button></div></li><li class="item" data-k="1"><div><h3>Badhusha</h3><span class="price">Rs. 120</span></div><div class="step"><button class="less" type="button" aria-label="Less Badhusha">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Badhusha">+</button></div></li><li class="item" data-k="2"><div><h3>Jangri</h3><span class="price">Rs. 120</span></div><div class="step"><button class="less" type="button" aria-label="Less Jangri">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Jangri">+</button></div></li><li class="item" data-k="3"><div><h3>Athirasam</h3><span class="price">Rs. 120</span></div><div class="step"><button class="less" type="button" aria-label="Less Athirasam">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Athirasam">+</button></div></li><li class="item" data-k="4"><div><h3>Rava Laddu</h3><span class="price">Rs. 80</span></div><div class="step"><button class="less" type="button" aria-label="Less Rava Laddu">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Rava Laddu">+</button></div></li><li class="item" data-k="5"><div><h3>Payaru</h3><span class="price">Rs. 80</span></div><div class="step"><button class="less" type="button" aria-label="Less Payaru">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Payaru">+</button></div></li><li class="item" data-k="6"><div><h3>Upputtu</h3><span class="price">Rs. 120</span></div><div class="step"><button class="less" type="button" aria-label="Less Upputtu">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Upputtu">+</button></div></li><li class="item" data-k="7"><div><h3>Kokkis</h3><span class="price">Rs. 60</span></div><div class="step"><button class="less" type="button" aria-label="Less Kokkis">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Kokkis">+</button></div></li><li class="item" data-k="8"><div><h3>Kara Kokkis</h3><span class="price">Rs. 60</span></div><div class="step"><button class="less" type="button" aria-label="Less Kara Kokkis">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Kara Kokkis">+</button></div></li><li class="item" data-k="9"><div><h3>Kai Murukku</h3><span class="price">Rs. 60</span></div><div class="step"><button class="less" type="button" aria-label="Less Kai Murukku">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Kai Murukku">+</button></div></li></ul></section><section aria-labelledby="s1"><h2 id="s1">By weight</h2><p class="note">Each tap adds 250 g.</p><ul class="items"><li class="item" data-k="10"><div><h3>Mysurpa</h3><span class="price">Rs. 3,500 per kg</span></div><div class="step"><button class="less" type="button" aria-label="Less Mysurpa">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Mysurpa">+</button></div></li><li class="item" data-k="11"><div><h3>Mixture, with cashew</h3><span class="price">Rs. 3,200 per kg</span></div><div class="step"><button class="less" type="button" aria-label="Less Mixture, with cashew">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Mixture, with cashew">+</button></div></li><li class="item" data-k="12"><div><h3>Dhodal</h3><span class="price">Rs. 3,000 per kg</span></div><div class="step"><button class="less" type="button" aria-label="Less Dhodal">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Dhodal">+</button></div></li><li class="item" data-k="13"><div><h3>Milk Toffee</h3><span class="price">Rs. 3,000 per kg</span></div><div class="step"><button class="less" type="button" aria-label="Less Milk Toffee">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Milk Toffee">+</button></div></li><li class="item" data-k="14"><div><h3>Mixture, without cashew</h3><span class="price">Rs. 2,700 per kg</span></div><div class="step"><button class="less" type="button" aria-label="Less Mixture, without cashew">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Mixture, without cashew">+</button></div></li><li class="item" data-k="15"><div><h3>Murukku</h3><span class="price">Rs. 2,700 per kg</span></div><div class="step"><button class="less" type="button" aria-label="Less Murukku">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Murukku">+</button></div></li><li class="item" data-k="16"><div><h3>Muscat</h3><span class="price">Rs. 2,700 per kg</span></div><div class="step"><button class="less" type="button" aria-label="Less Muscat">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Muscat">+</button></div></li><li class="item" data-k="17"><div><h3>Karasev</h3><span class="price">Rs. 2,600 per kg</span></div><div class="step"><button class="less" type="button" aria-label="Less Karasev">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Karasev">+</button></div></li><li class="item" data-k="18"><div><h3>Sweet Muttai</h3><span class="price">Rs. 2,500 per kg</span></div><div class="step"><button class="less" type="button" aria-label="Less Sweet Muttai">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Sweet Muttai">+</button></div></li><li class="item" data-k="19"><div><h3>Ribbon Pakoda</h3><span class="price">Rs. 2,500 per kg</span></div><div class="step"><button class="less" type="button" aria-label="Less Ribbon Pakoda">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Ribbon Pakoda">+</button></div></li><li class="item" data-k="20"><div><h3>Kara Muttai</h3><span class="price">Rs. 2,400 per kg</span></div><div class="step"><button class="less" type="button" aria-label="Less Kara Muttai">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Kara Muttai">+</button></div></li><li class="item" data-k="21"><div><h3>Kesari</h3><span class="price">Rs. 2,300 per kg</span></div><div class="step"><button class="less" type="button" aria-label="Less Kesari">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Kesari">+</button></div></li><li class="item" data-k="22"><div><h3>Coconut Toffee</h3><span class="price">Rs. 2,000 per kg</span></div><div class="step"><button class="less" type="button" aria-label="Less Coconut Toffee">−</button><output aria-live="polite"></output><button class="more" type="button" aria-label="Add Coconut Toffee">+</button></div></li></ul></section></main>
+<footer>South Indian and Sri Lankan sweets and savouries. 100% vegetarian.</footer>
+</div>
+<div class="bar" id="bar" hidden><button type="button" id="review"><span id="count"></span><span id="total"></span></button></div>
+<dialog id="dlg" aria-labelledby="dt">
+<form id="form" novalidate>
+<div class="head"><h2 id="dt">Your order</h2><button class="close" type="button" id="close">Keep browsing</button></div>
+<ul class="sum" id="sum"></ul>
+<fieldset ><legend>How would you like it?</legend><div class="pick">
+<label><input type="radio" name="how" value="pickup" checked> Pick up</label>
+<label><input type="radio" name="how" value="delivery"> Delivery</label></div></fieldset>
+<div class="f" id="addrF" hidden><label for="addr">Delivery address</label><textarea id="addr" rows="2" autocomplete="street-address" aria-describedby="addrE"></textarea><p class="err" id="addrE" hidden>Please add your address, or choose Pick up.</p></div>
+<div class="f"><label for="who">Your name</label><input id="who" autocomplete="name" aria-describedby="whoE"><p class="err" id="whoE" hidden>Please add your name.</p></div>
+<div class="f"><label for="extra">Anything else? (optional)</label><input id="extra" autocomplete="off"></div>
+<button class="send" type="submit">Continue in WhatsApp</button>
+<p class="small">You don't pay here. Kriyas will confirm your order, the total and any delivery charge on WhatsApp.</p>
+</form>
+</dialog>
+<script>
+const S={"name":"Kriyas","whatsapp":"94770037113","step":250,"items":[{"name":"Laddu","price":100},{"name":"Badhusha","price":120},{"name":"Jangri","price":120},{"name":"Athirasam","price":120},{"name":"Rava Laddu","price":80},{"name":"Payaru","price":80},{"name":"Upputtu","price":120},{"name":"Kokkis","price":60},{"name":"Kara Kokkis","price":60},{"name":"Kai Murukku","price":60},{"name":"Mysurpa","price":3500,"kg":true},{"name":"Mixture, with cashew","price":3200,"kg":true},{"name":"Dhodal","price":3000,"kg":true},{"name":"Milk Toffee","price":3000,"kg":true},{"name":"Mixture, without cashew","price":2700,"kg":true},{"name":"Murukku","price":2700,"kg":true},{"name":"Muscat","price":2700,"kg":true},{"name":"Karasev","price":2600,"kg":true},{"name":"Sweet Muttai","price":2500,"kg":true},{"name":"Ribbon Pakoda","price":2500,"kg":true},{"name":"Kara Muttai","price":2400,"kg":true},{"name":"Kesari","price":2300,"kg":true},{"name":"Coconut Toffee","price":2000,"kg":true}]};
+const $=i=>document.getElementById(i),cart={},rs=n=>'Rs. '+Math.round(n).toLocaleString('en-LK');
+const items=S.items,amt=(i,q)=>i.kg?(q*S.step<1000?q*S.step+' g':q*S.step/1000+' kg'):String(q),cost=(i,q)=>i.kg?i.price*q*S.step/1000:i.price*q;
+const lines=()=>items.map((i,k)=>[i,cart[k]||0]).filter(l=>l[1]),sum=()=>lines().reduce((t,[i,q])=>t+cost(i,q),0);
+function draw(){document.querySelectorAll('.item').forEach(e=>{const k=+e.dataset.k,q=cart[k]||0;e.classList.toggle('on',q>0);e.querySelector('output').textContent=q?amt(items[k],q):''});
+const n=lines().length;$('bar').hidden=!n;$('count').textContent='Review order ('+n+(n==1?' item)':' items)');$('total').textContent=rs(sum());
+const u=$('sum');u.textContent='';for(const [i,q] of lines())row(u,(i.kg?amt(i,q)+' ':q+' × ')+i.name,rs(cost(i,q)));row(u,'Total',rs(sum()),'t');if(!n&&$('dlg').open)$('dlg').close()}
+function row(u,a,b,c){const l=document.createElement('li');if(c)l.className=c;for(const t of[a,b]){const s=document.createElement('span');s.textContent=t;l.append(s)}u.append(l)}
+document.querySelector('.menu').onclick=e=>{const b=e.target.closest('.step button');if(!b)return;const r=b.closest('.item'),k=+r.dataset.k;cart[k]=Math.max(0,Math.min(999,(cart[k]||0)+(b.classList.contains('more')?1:-1)));draw();if(!cart[k]&&b.classList.contains('less'))r.querySelector('.more').focus()};
+$('review').onclick=()=>$('dlg').showModal();$('close').onclick=()=>$('dlg').close();
+const how=()=>document.querySelector('[name=how]:checked').value;
+document.querySelectorAll('[name=how]').forEach(r=>r.onchange=()=>{$('addrF').hidden=how()!='delivery'});
+function need(f,e,ok){$(e).hidden=ok;$(f).setAttribute('aria-invalid',String(!ok));return ok}
+function message(){const L=['Hi '+S.name+', I would like to order:',''];for(const [i,q] of lines())L.push('- '+(i.kg?amt(i,q)+' ':q+' x ')+i.name+': '+rs(cost(i,q)));L.push('','Total: '+rs(sum()),'',how()=='delivery'?'Deliver to: '+$('addr').value.trim():'I will pick it up.','Name: '+$('who').value.trim());if($('extra').value.trim())L.push('Note: '+$('extra').value.trim());return L.join('\n')}
+$('form').onsubmit=e=>{e.preventDefault();const a=need('who','whoE',!!$('who').value.trim()),b=need('addr','addrE',how()!='delivery'||!!$('addr').value.trim());if(!b)return $('addr').focus();if(!a)return $('who').focus();
+const u='https://wa.me/'+S.whatsapp+'?text='+encodeURIComponent(message());location.href=u};
+draw();
+</script>
+</body>
+</html>
